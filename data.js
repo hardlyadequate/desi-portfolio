@@ -175,6 +175,22 @@ const ITEMS = [
   },
   {
     type: "writing",
+    title: "China's Insider Advantage, Part 3: The Persistence of China's Talent System",
+    url: "https://www2.dtex.ai/China-insider-risk-report-part-3",
+    description: "Part three of the DTEX China's Insider Advantage report series, following what replaced the Thousand Talents Program: national programs like Qiming, district and municipal talent plans, and innovation clusters that recruit under names no Western screening list carries. Co-author.",
+    tags: ["writing", "report", "china", "nation-state", "espionage"],
+    date: "2026-10-15"
+  },
+  {
+    type: "writing",
+    title: "i³ Threat Advisory: The Insider Attribution Paradox: Human vs. AI Agent Activity",
+    url: "https://www.dtex.ai/resources/i3-threat-advisory-ai-agent-attribution/",
+    description: "How to attribute AI agent activity by linking prompts to actions, and which Copilot and Claude log fields separate human activity from agent activity.",
+    tags: ["writing", "ai", "agentic-ai", "insider-threat"],
+    date: "2026-10-15"
+  },
+  {
+    type: "writing",
     title: "AI Distillation: China's Latest Insider Attack Angle",
     url: "https://www.dtex.ai/blog/ai-distillation-chinas-latest-insider-attack-angle/",
     description: "A DTEX blog examining industrial-scale AI model distillation by China-based AI companies as the latest angle on insider-enabled technology transfer, and what it means for insider risk programs. Contributing researcher.",
@@ -1643,6 +1659,14 @@ const ITEMS = [
     description: "Let's Data Science covers the DTEX Claude Cowork research, quoting Alex Desmond on the exfiltration kill chain compressing from hours to as little as 10 to 30 minutes.",
     tags: ["press", "ai", "agentic-ai", "insider-threat"],
     date: "2026-06-04"
+  },
+  {
+    type: "newsletter",
+    title: "The Bug Behind the TV - Issue #27",
+    url: "https://desi-5.kit.com/posts/the-bug-behind-the-tv-issue-27-insider-threat-weekly",
+    description: "An OpenAI engineer charged over a bug behind a TV, North Korea's laptop farms, a bank looted by its own bosses and AI agents nobody is watching.",
+    tags: ["newsletter", "dprk", "fraud", "ai", "insider-threat"],
+    date: "2026-10-18"
   },
   {
     type: "newsletter",
