@@ -5,7 +5,16 @@
     tags: new Set()
   };
 
+  const TYPE_LABELS = {
+    writing: "Writing",
+    press: "Press",
+    youtube: "YouTube",
+    podcast: "Podcast",
+    newsletter: "Newsletter"
+  };
+
   const lists = {
+    all: document.getElementById("list-all"),
     writing: document.getElementById("list-writing"),
     press: document.getElementById("list-press"),
     youtube: document.getElementById("list-youtube"),
@@ -13,6 +22,7 @@
     newsletter: document.getElementById("list-newsletter")
   };
   const sections = {
+    all: document.querySelector('section[data-section="all"]'),
     writing: document.querySelector('section[data-section="writing"]'),
     press: document.querySelector('section[data-section="press"]'),
     youtube: document.querySelector('section[data-section="youtube"]'),
@@ -87,8 +97,9 @@
     return escapeHTML(str).replace(/"/g, "&quot;");
   }
 
-  function rowHTML(item) {
-    const tagsHTML = item.tags.map(escapeHTML).join(" · ");
+  function rowHTML(item, showType) {
+    const labels = showType && TYPE_LABELS[item.type] ? [TYPE_LABELS[item.type]].concat(item.tags) : item.tags;
+    const tagsHTML = labels.map(escapeHTML).join(" · ");
     return `
       <a class="row" href="${escapeAttr(item.url)}" target="_blank" rel="noopener noreferrer">
         <div class="row-main">
@@ -111,11 +122,15 @@
       lists[type].innerHTML = "";
     });
 
+    // "All" shows one list, newest first, with each row labelled by type.
+    // A single type shows that type's own list.
+    const showAll = state.type === "all";
     filtered.forEach((item) => {
-      if (!lists[item.type]) return;
+      const target = showAll ? lists.all : lists[item.type];
+      if (!target || !TYPE_LABELS[item.type]) return;
       const li = document.createElement("li");
-      li.innerHTML = rowHTML(item);
-      lists[item.type].appendChild(li);
+      li.innerHTML = rowHTML(item, showAll);
+      target.appendChild(li);
     });
 
     Object.keys(sections).forEach((type) => {
