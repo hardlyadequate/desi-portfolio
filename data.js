@@ -25,7 +25,7 @@ const SOCIAL_LINKS = {
   youtube: "https://www.youtube.com/@desiofalltrades",
   podcast: "https://www.forensicfocus.com/podcast/",
   linkedin: "https://www.linkedin.com/in/alexdesmond/",
-  newsletter: "https://desi-5.kit.com/profile"
+  newsletter: "https://insiderthreatweekly.com"
 };
 
 const ITEMS = [
@@ -1659,6 +1659,78 @@ const ITEMS = [
     description: "Let's Data Science covers the DTEX Claude Cowork research, quoting Alex Desmond on the exfiltration kill chain compressing from hours to as little as 10 to 30 minutes.",
     tags: ["press", "ai", "agentic-ai", "insider-threat"],
     date: "2026-06-04"
+  },
+  {
+    type: "newsletter",
+    title: "The 2026 Insider Threat Case File",
+    url: "https://insiderthreatweekly.com",
+    description: "18 of the year's strongest insider cases from Insider Threat Weekly, one page each: what happened, the red flags in hindsight, and how it was caught. Free when you subscribe.",
+    tags: ["newsletter", "case-file", "insider-threat", "guide"],
+    date: "2026-12-15"
+  },
+  {
+    type: "newsletter",
+    title: "Just Under the Limit - Issue #35",
+    url: "https://desi-5.kit.com/posts/just-under-the-limit-issue-35-insider-threat-weekly",
+    description: "An Amazon employee approved $24M in fake invoices, each just under the limit. Plus an accountant charged with spying and deputies abusing Flock.",
+    tags: ["newsletter", "fraud", "espionage", "ai", "insider-threat"],
+    date: "2026-12-14"
+  },
+  {
+    type: "newsletter",
+    title: "Willful Blindness - Issue #34",
+    url: "https://desi-5.kit.com/posts/willful-blindness-issue-34-insider-threat-weekly",
+    description: "Nvidia's CEO in front of Congress, spies chasing AI lab secrets, a fired worker back at the school gates, and our 2026 map of who spies on whom.",
+    tags: ["newsletter", "espionage", "china", "workplace-violence", "insider-threat"],
+    date: "2026-12-07"
+  },
+  {
+    type: "newsletter",
+    title: "Back in the Chair - Issue #33",
+    url: "https://desi-5.kit.com/posts/back-in-the-chair-issue-33-insider-threat-weekly",
+    description: "Nvidia's board brought back its CEO, a jury found Huawei guilty of trade secret theft and a fired worker set off a bomb under his ex-boss's car.",
+    tags: ["newsletter", "trade-secrets", "china", "workplace-violence", "insider-threat"],
+    date: "2026-11-29"
+  },
+  {
+    type: "newsletter",
+    title: "The Spy at the Coffee Shop - Issue #32",
+    url: "https://desi-5.kit.com/posts/the-spy-at-the-coffee-shop-issue-32-insider-threat-weekly",
+    description: "An alleged Russian agent photographed defence staff's laptop screens, a postal inspector stole scam victims' cash, and a CFO billed her flights.",
+    tags: ["newsletter", "espionage", "russia", "fraud", "insider-threat"],
+    date: "2026-11-22"
+  },
+  {
+    type: "newsletter",
+    title: "Nvidia's CEO Resigns - Issue #31",
+    url: "https://desi-5.kit.com/posts/nvidia-s-ceo-resigns-issue-31-insider-threat-weekly",
+    description: "Nvidia's CEO resigns amid spy concerns, a US soldier is held in the UK over Russia, and an engineer allegedly asked Claude how to steal secrets.",
+    tags: ["newsletter", "espionage", "ai", "trade-secrets", "insider-threat"],
+    date: "2026-11-15"
+  },
+  {
+    type: "newsletter",
+    title: "The Confession Was Only Part of It - Issue #30",
+    url: "https://desi-5.kit.com/posts/the-confession-was-only-part-of-it-issue-30-insider-threat-weekly",
+    description: "An FBI agent stole 2.5 times what he confessed to, an IT contractor spied for Ethiopia, and a hospital's patient records ended up in an AI tool.",
+    tags: ["newsletter", "fraud", "espionage", "ai", "insider-threat"],
+    date: "2026-11-08"
+  },
+  {
+    type: "newsletter",
+    title: "Two Contractors, One Week - Issue #29",
+    url: "https://desi-5.kit.com/posts/two-contractors-one-week-issue-29-insider-threat-weekly",
+    description: "Two cleared contractors accused of leaking classified material online, one AI agent loose on a Pentagon network, and agents muting their alarms.",
+    tags: ["newsletter", "leaks", "ai", "contractors", "insider-threat"],
+    date: "2026-11-01"
+  },
+  {
+    type: "newsletter",
+    title: "The Model That Found the Keys - Issue #28",
+    url: "https://desi-5.kit.com/posts/the-model-that-found-the-keys-issue-28-insider-threat-weekly",
+    description: "An AI model that broke into a government site, spies courting AI staff, Anthropic's draft AI bill, and Eminem's studio hand who sold his tracks.",
+    tags: ["newsletter", "ai", "espionage", "policy", "insider-threat"],
+    date: "2026-10-25"
   },
   {
     type: "newsletter",
