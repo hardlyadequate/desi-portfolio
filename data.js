@@ -175,6 +175,22 @@ const ITEMS = [
   },
   {
     type: "writing",
+    title: "China's Insider Advantage, Part 4: Countering Insider Risk From China's Talent System",
+    url: "https://www2.dtex.ai/countering-insider-risk-china-talent-system",
+    description: "The final report in the DTEX China's Insider Advantage series: how to map exposure to China's talent recruitment, decide which collaborations to trust, and put controls in place before data leaves. Only two of the six China-linked theft cases it examines were caught by the victim's own controls.",
+    tags: ["writing", "report", "china", "nation-state", "espionage"],
+    date: "2026-12-15"
+  },
+  {
+    type: "writing",
+    title: "i³ Threat Advisory: How Insiders Bypass AI Guardrails With Abliterated Models",
+    url: "https://www.dtex.ai/resources/i%C2%B3-threat-advisory-how-insiders-bypass-ai-guardrails-with-abliterated-models/",
+    description: "How employees swap an approved AI coding agent onto a model with its refusal safeguards removed, with two case studies and the detection signals and hunting queries to catch it.",
+    tags: ["writing", "ai", "agentic-ai", "insider-threat"],
+    date: "2026-12-08"
+  },
+  {
+    type: "writing",
     title: "China's Insider Advantage, Part 3: The Persistence of China's Talent System",
     url: "https://www2.dtex.ai/China-insider-risk-report-part-3",
     description: "Part three of the DTEX China's Insider Advantage report series, following what replaced the Thousand Talents Program: national programs like Qiming, district and municipal talent plans, and innovation clusters that recruit under names no Western screening list carries. Co-author.",
