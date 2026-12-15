@@ -1494,6 +1494,30 @@ const ITEMS = [
   },
   {
     type: "podcast",
+    title: "Finding Victims Faster: Semantics 21 on the Hidden Clues in Digital Media",
+    url: "https://www.forensicfocus.com/podcast/finding-victims-faster-semantics-21-on-the-hidden-clues-in-digital-media/",
+    description: "Tom Oldroyd of Semantics 21 explains how investigators can use offline AI to geolocate images, check files for AI-generated content, attribute photos to Apple devices and trace where social media images came from.",
+    tags: ["forensic-focus", "podcast", "guest-interview", "ai"],
+    date: "2026-11-26"
+  },
+  {
+    type: "podcast",
+    title: "Page One's Rob Fried And Andrew Milauskas On Using AI In Digital Forensics And E-Discovery",
+    url: "https://www.forensicfocus.com/podcast/page-ones-rob-fried-and-andrew-milauskas-on-using-ai-in-digital-forensics-and-e-discovery/",
+    description: "Rob Fried and Andrew Milauskas talk through forensics.expert, a free AI portal built on Rob's digital forensics content, and how to use AI responsibly in investigations and e-discovery.",
+    tags: ["forensic-focus", "podcast", "guest-interview", "ai"],
+    date: "2026-11-05"
+  },
+  {
+    type: "podcast",
+    title: "Agentic AI For Digital Investigations: Matt Goeckel Introduces Cellebrite Genesis",
+    url: "https://www.forensicfocus.com/podcast/agentic-ai-for-digital-investigations-matt-goeckel-introduces-cellebrite-genesis/",
+    description: "Matt Goeckel demonstrates Cellebrite Genesis, an agentic AI tool for questioning evidence, covering consistency across runs, hosting, data limits, new iOS versions and keeping searches within a warrant's scope.",
+    tags: ["forensic-focus", "podcast", "guest-interview", "ai", "agentic-ai"],
+    date: "2026-10-27"
+  },
+  {
+    type: "podcast",
     title: "On-Scene Digital Forensics: Winning Investigations Before The Lab",
     url: "https://www.forensicfocus.com/podcast/on-scene-digital-forensics-winning-investigations-before-the-lab/",
     description: "Stuart Hutchinson, VP of Sales at ADF Solutions, discusses on-scene digital forensics and empowering first responders during the golden hour of an investigation.",
