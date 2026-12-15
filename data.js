@@ -177,7 +177,7 @@ const ITEMS = [
     type: "writing",
     title: "China's Insider Advantage, Part 4: Countering Insider Risk From China's Talent System",
     url: "https://www2.dtex.ai/countering-insider-risk-china-talent-system",
-    description: "The final report in the DTEX China's Insider Advantage series: how to map exposure to China's talent recruitment, decide which collaborations to trust, and put controls in place before data leaves. Only two of the six China-linked theft cases it examines were caught by the victim's own controls.",
+    description: "The final report in the DTEX China's Insider Advantage series: how to map exposure to China's talent recruitment, decide which collaborations to trust, and put controls in place before data leaves. Only two of the six China-linked theft cases it examines were caught by the victim's own controls. Co-author.",
     tags: ["writing", "report", "china", "nation-state", "espionage"],
     date: "2026-12-15"
   },
