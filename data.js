@@ -515,7 +515,7 @@ const ITEMS = [
     url: "https://www.youtube.com/watch?v=MmYLeBRT4HM",
     description: "Chest day session during a bulking cycle.",
     tags: ["fitness", "training"],
-    date: "2025-07-12"
+    date: "2025-05-07"
   },
   {
     type: "youtube",
@@ -523,7 +523,7 @@ const ITEMS = [
     url: "https://www.youtube.com/watch?v=GmWOqrbOen8",
     description: "Fitness tips aimed at desk-bound security professionals.",
     tags: ["fitness", "cybersecurity"],
-    date: "2025-07-12"
+    date: "2025-03-14"
   },
   {
     type: "youtube",
@@ -531,7 +531,7 @@ const ITEMS = [
     url: "https://www.youtube.com/watch?v=xoBZDh3SmlQ",
     description: "Client testimonial after completing an 8-week challenge.",
     tags: ["fitness", "testimonial"],
-    date: "2025-07-12"
+    date: "2025-02-11"
   },
   {
     type: "youtube",
@@ -539,7 +539,7 @@ const ITEMS = [
     url: "https://www.youtube.com/watch?v=WIkalsHFFFg",
     description: "How-to on taking your own body measurements.",
     tags: ["fitness", "tutorial"],
-    date: "2025-07-12"
+    date: "2024-12-14"
   },
   {
     type: "youtube",
@@ -547,7 +547,7 @@ const ITEMS = [
     url: "https://www.youtube.com/watch?v=kwr9XgTvvss",
     description: "Final check-in before a photoshoot, 4 days out.",
     tags: ["fitness", "prep"],
-    date: "2024-07-12"
+    date: "2024-04-27"
   },
   {
     type: "youtube",
@@ -555,7 +555,7 @@ const ITEMS = [
     url: "https://www.youtube.com/watch?v=_2zr2Cf7FEM",
     description: "Physique prep log, 16 days out.",
     tags: ["fitness", "prep"],
-    date: "2024-07-12"
+    date: "2024-04-12"
   },
   {
     type: "youtube",
@@ -563,7 +563,7 @@ const ITEMS = [
     url: "https://www.youtube.com/watch?v=ZWP6H5MFX9s",
     description: "Physique prep log, 23 days out.",
     tags: ["fitness", "prep"],
-    date: "2024-07-12"
+    date: "2024-04-05"
   },
   {
     type: "youtube",
@@ -571,7 +571,7 @@ const ITEMS = [
     url: "https://www.youtube.com/watch?v=i0U_CVdfNs8",
     description: "Physique prep log, 29 days out.",
     tags: ["fitness", "prep"],
-    date: "2024-07-12"
+    date: "2024-03-17"
   },
   {
     type: "youtube",
@@ -579,7 +579,7 @@ const ITEMS = [
     url: "https://www.youtube.com/watch?v=22qytINrp-U",
     description: "Physique prep log, 38 days out.",
     tags: ["fitness", "prep"],
-    date: "2024-07-12"
+    date: "2024-03-09"
   },
   {
     type: "youtube",
@@ -587,7 +587,7 @@ const ITEMS = [
     url: "https://www.youtube.com/watch?v=Zm48Dr0rvM8",
     description: "Weigh-in day, 39 days out from a shoot/competition.",
     tags: ["fitness", "prep"],
-    date: "2024-07-12"
+    date: "2024-03-08"
   },
   {
     type: "youtube",
@@ -595,7 +595,7 @@ const ITEMS = [
     url: "https://www.youtube.com/watch?v=kJHtAv83xyg",
     description: "Upper body training session, 48 days out.",
     tags: ["fitness", "prep", "training"],
-    date: "2024-07-12"
+    date: "2024-02-24"
   },
   {
     type: "youtube",
@@ -603,7 +603,7 @@ const ITEMS = [
     url: "https://www.youtube.com/watch?v=JPbvXAuG-rc",
     description: "Physique prep log, 8 weeks out (part 2).",
     tags: ["fitness", "prep"],
-    date: "2024-07-12"
+    date: "2024-02-16"
   },
   {
     type: "youtube",
@@ -611,7 +611,7 @@ const ITEMS = [
     url: "https://www.youtube.com/watch?v=lTh8hCNHCrU",
     description: "Physique prep log, 8 weeks out (part 1).",
     tags: ["fitness", "prep"],
-    date: "2024-07-12"
+    date: "2024-02-16"
   },
   {
     type: "youtube",
@@ -619,7 +619,7 @@ const ITEMS = [
     url: "https://www.youtube.com/watch?v=fecw3aFHpNs",
     description: "Physique prep log, 9 weeks out (part 1).",
     tags: ["fitness", "prep"],
-    date: "2024-07-12"
+    date: "2024-02-16"
   },
   {
     type: "youtube",
@@ -627,7 +627,7 @@ const ITEMS = [
     url: "https://www.youtube.com/watch?v=vbhluzqQGIQ",
     description: "Physique prep log, 9 weeks out (part 2).",
     tags: ["fitness", "prep"],
-    date: "2024-07-12"
+    date: "2024-02-16"
   },
   {
     type: "youtube",
@@ -635,7 +635,7 @@ const ITEMS = [
     url: "https://www.youtube.com/watch?v=koCkrBtW3CM",
     description: "Chest, biceps, and triceps session, 74 days out.",
     tags: ["fitness", "prep", "training"],
-    date: "2024-07-12"
+    date: "2024-01-30"
   },
   {
     type: "youtube",
@@ -643,7 +643,7 @@ const ITEMS = [
     url: "https://www.youtube.com/watch?v=eCXLrLLhT7I",
     description: "Competing in the Thunder Challenge at Rogue, 2024.",
     tags: ["fitness", "ctf"],
-    date: "2024-07-12"
+    date: "2024-01-27"
   },
   {
     type: "youtube",
@@ -651,7 +651,7 @@ const ITEMS = [
     url: "https://www.youtube.com/watch?v=sjDW3Cl-RS0",
     description: "Targeted chest session, 80 days out.",
     tags: ["fitness", "prep", "training"],
-    date: "2024-07-12"
+    date: "2024-01-24"
   },
   {
     type: "youtube",
@@ -659,7 +659,7 @@ const ITEMS = [
     url: "https://www.youtube.com/watch?v=b7zReP978E0",
     description: "Legs and abs session, 85 days out.",
     tags: ["fitness", "prep", "training"],
-    date: "2024-07-12"
+    date: "2024-01-18"
   },
   {
     type: "youtube",
@@ -667,7 +667,7 @@ const ITEMS = [
     url: "https://www.youtube.com/watch?v=fkFJ4451jP0",
     description: "Daily nutrition/diet log, 85 days out.",
     tags: ["fitness", "nutrition", "prep"],
-    date: "2024-07-12"
+    date: "2023-12-28"
   },
   {
     type: "youtube",
@@ -675,7 +675,7 @@ const ITEMS = [
     url: "https://www.youtube.com/watch?v=cwDXsqb3d5o",
     description: "Current calories and diet breakdown, 86 days out.",
     tags: ["fitness", "nutrition", "prep"],
-    date: "2024-07-12"
+    date: "2023-12-27"
   },
   {
     type: "youtube",
@@ -683,7 +683,7 @@ const ITEMS = [
     url: "https://www.youtube.com/watch?v=5d6GZBn8SBM",
     description: "A look at day-to-day work as a Principal Detection Engineer.",
     tags: ["cybersecurity", "career", "detection-engineering"],
-    date: "2025-07-12"
+    date: "2024-09-30"
   },
   {
     type: "youtube",
@@ -691,7 +691,7 @@ const ITEMS = [
     url: "https://www.youtube.com/watch?v=arzFZCaw6uw",
     description: "How to plan a cybersecurity career and build specializations.",
     tags: ["cybersecurity", "career"],
-    date: "2025-07-12"
+    date: "2024-09-22"
   },
   {
     type: "youtube",
@@ -699,7 +699,7 @@ const ITEMS = [
     url: "https://www.youtube.com/watch?v=iC3svWQIy1M",
     description: "The security and sanitization challenges of electronic equipment in operating rooms.",
     tags: ["cybersecurity", "healthcare"],
-    date: "2025-07-12"
+    date: "2024-09-16"
   },
   {
     type: "youtube",
@@ -707,7 +707,7 @@ const ITEMS = [
     url: "https://www.youtube.com/watch?v=-oO7pmHxRPI",
     description: "Networking advice for introverts working in IT.",
     tags: ["cybersecurity", "career"],
-    date: "2025-07-12"
+    date: "2024-09-02"
   },
   {
     type: "youtube",
@@ -715,7 +715,7 @@ const ITEMS = [
     url: "https://www.youtube.com/watch?v=se9r-Ooe3Js",
     description: "Personal experience and insights from completing a Master's in Cyber Security.",
     tags: ["cybersecurity", "career", "training"],
-    date: "2025-07-12"
+    date: "2024-08-27"
   },
   {
     type: "youtube",
@@ -723,7 +723,7 @@ const ITEMS = [
     url: "https://www.youtube.com/watch?v=3r00XY-15T8",
     description: "Personal journey moving from IT into cybersecurity, with tips for success.",
     tags: ["cybersecurity", "career"],
-    date: "2025-07-12"
+    date: "2024-08-22"
   },
   {
     type: "youtube",
@@ -731,7 +731,7 @@ const ITEMS = [
     url: "https://www.youtube.com/watch?v=BJZG0YEClgE",
     description: "Business strategy and cyber threat landscape in the Middle East.",
     tags: ["cybersecurity"],
-    date: "2025-07-12"
+    date: "2024-08-15"
   },
   {
     type: "youtube",
@@ -739,7 +739,7 @@ const ITEMS = [
     url: "https://www.youtube.com/watch?v=glKhYZeWPl8",
     description: "Whether certifications are still necessary for entry-level cybersecurity jobs.",
     tags: ["cybersecurity", "career", "certifications"],
-    date: "2025-07-12"
+    date: "2024-08-11"
   },
   {
     type: "youtube",
@@ -747,7 +747,7 @@ const ITEMS = [
     url: "https://www.youtube.com/watch?v=cxSlyJyiUKs",
     description: "A look at day-to-day work as a Big 4 cybersecurity consulting director.",
     tags: ["cybersecurity", "career", "consulting"],
-    date: "2025-07-12"
+    date: "2024-08-09"
   },
   {
     type: "youtube",
@@ -755,7 +755,7 @@ const ITEMS = [
     url: "https://www.youtube.com/watch?v=CHAWDyc5h_U",
     description: "How to transfer existing skills into a cybersecurity career.",
     tags: ["cybersecurity", "career"],
-    date: "2025-07-12"
+    date: "2024-08-08"
   },
   {
     type: "youtube",
@@ -763,7 +763,7 @@ const ITEMS = [
     url: "https://www.youtube.com/watch?v=5DKV61FMme8",
     description: "Tips for finding personal time and avoiding burnout in a demanding career.",
     tags: ["cybersecurity", "wellbeing", "career"],
-    date: "2025-07-12"
+    date: "2024-08-07"
   },
   {
     type: "youtube",
@@ -771,7 +771,7 @@ const ITEMS = [
     url: "https://www.youtube.com/watch?v=8TtTp6QtjOA",
     description: "How to build an effective mentoring relationship in cybersecurity.",
     tags: ["cybersecurity", "career", "mentoring"],
-    date: "2025-07-12"
+    date: "2024-08-06"
   },
   {
     type: "youtube",
@@ -779,7 +779,7 @@ const ITEMS = [
     url: "https://www.youtube.com/watch?v=7T6tvoSMUOs",
     description: "Lessons on mentorship and career success for cyber professionals.",
     tags: ["cybersecurity", "career", "mentoring"],
-    date: "2025-07-12"
+    date: "2024-08-03"
   },
   {
     type: "youtube",
@@ -787,7 +787,7 @@ const ITEMS = [
     url: "https://www.youtube.com/watch?v=lxIC7FyjRew",
     description: "How community service and networking can help grow a business or career.",
     tags: ["cybersecurity", "career", "networking"],
-    date: "2025-07-12"
+    date: "2024-07-28"
   },
   {
     type: "youtube",
@@ -795,7 +795,7 @@ const ITEMS = [
     url: "https://www.youtube.com/watch?v=9ulk0bY5yh0",
     description: "JavaScript accessibility considerations for web developers.",
     tags: ["cybersecurity", "web-dev"],
-    date: "2025-07-12"
+    date: "2024-07-26"
   },
   {
     type: "youtube",
@@ -803,7 +803,7 @@ const ITEMS = [
     url: "https://www.youtube.com/watch?v=BJrO9j8AxlI",
     description: "A beginner's guide to understanding and using IP addresses.",
     tags: ["cybersecurity", "networking", "fundamentals"],
-    date: "2025-07-12"
+    date: "2024-07-20"
   },
   {
     type: "youtube",
@@ -811,7 +811,7 @@ const ITEMS = [
     url: "https://www.youtube.com/watch?v=6kwopx1gc7o",
     description: "How to get the most protection out of your security stack.",
     tags: ["cybersecurity"],
-    date: "2025-07-12"
+    date: "2024-07-17"
   },
   {
     type: "youtube",
@@ -819,7 +819,7 @@ const ITEMS = [
     url: "https://www.youtube.com/watch?v=sSxNIe2sago",
     description: "Navigating security frameworks and client confusion in consulting.",
     tags: ["cybersecurity", "consulting"],
-    date: "2025-07-12"
+    date: "2024-07-17"
   },
   {
     type: "youtube",
@@ -827,7 +827,7 @@ const ITEMS = [
     url: "https://www.youtube.com/watch?v=kUVw5G5cXQI",
     description: "A guide to subnetting and other core networking fundamentals.",
     tags: ["cybersecurity", "networking", "fundamentals"],
-    date: "2025-07-12"
+    date: "2024-07-15"
   },
   {
     type: "youtube",
@@ -835,7 +835,7 @@ const ITEMS = [
     url: "https://www.youtube.com/watch?v=xVyFwd4E29s",
     description: "How customer gratitude shows up around impactful incident response work.",
     tags: ["cybersecurity", "incident-response"],
-    date: "2025-07-12"
+    date: "2024-07-14"
   },
   {
     type: "youtube",
@@ -843,7 +843,7 @@ const ITEMS = [
     url: "https://www.youtube.com/watch?v=8yY1j52Mgw4",
     description: "Balancing internal and external incident response teams.",
     tags: ["cybersecurity", "incident-response"],
-    date: "2025-07-12"
+    date: "2024-07-13"
   },
   {
     type: "youtube",
@@ -851,7 +851,7 @@ const ITEMS = [
     url: "https://www.youtube.com/watch?v=f13AIno9cKE",
     description: "Using YouTube to learn practical trade and DIY skills.",
     tags: ["cybersecurity", "career"],
-    date: "2024-07-12"
+    date: "2024-07-11"
   },
   {
     type: "youtube",
@@ -859,7 +859,7 @@ const ITEMS = [
     url: "https://www.youtube.com/watch?v=P45haEfGIdQ",
     description: "Why vendor training and certifications matter in the IT industry.",
     tags: ["cybersecurity", "career", "certifications"],
-    date: "2024-07-12"
+    date: "2024-07-09"
   },
   {
     type: "youtube",
@@ -867,7 +867,7 @@ const ITEMS = [
     url: "https://www.youtube.com/watch?v=gwtF1FLvyAo",
     description: "How the Air Force cyber training pipeline shapes skills and networking.",
     tags: ["cybersecurity", "career", "military"],
-    date: "2024-07-12"
+    date: "2024-07-05"
   },
   {
     type: "youtube",
@@ -875,7 +875,7 @@ const ITEMS = [
     url: "https://www.youtube.com/watch?v=f_NavDyFQH4",
     description: "Finding balance while growing personally and professionally in cyber.",
     tags: ["cybersecurity", "career", "wellbeing"],
-    date: "2024-07-12"
+    date: "2024-06-08"
   },
   {
     type: "youtube",
@@ -883,7 +883,7 @@ const ITEMS = [
     url: "https://www.youtube.com/watch?v=wLBbc5Pvse4",
     description: "Building snapshot report cards using Grafana.",
     tags: ["cybersecurity", "writing"],
-    date: "2024-07-12"
+    date: "2024-06-06"
   },
   {
     type: "youtube",
@@ -891,7 +891,7 @@ const ITEMS = [
     url: "https://www.youtube.com/watch?v=I781oeSwwaY",
     description: "A look at day-to-day work as a threat analyst.",
     tags: ["cybersecurity", "incident-response", "career"],
-    date: "2024-07-12"
+    date: "2024-06-05"
   },
   {
     type: "youtube",
@@ -899,7 +899,7 @@ const ITEMS = [
     url: "https://www.youtube.com/watch?v=73ZA2Y0ChyM",
     description: "Personal journey moving from architecture into technology and data.",
     tags: ["cybersecurity", "career"],
-    date: "2024-07-12"
+    date: "2024-06-04"
   },
   {
     type: "youtube",
@@ -907,7 +907,7 @@ const ITEMS = [
     url: "https://www.youtube.com/watch?v=uXhRpf_35Bw",
     description: "Soft skills that support professional success in cybersecurity.",
     tags: ["cybersecurity", "career"],
-    date: "2024-07-12"
+    date: "2024-05-28"
   },
   {
     type: "youtube",
@@ -915,7 +915,7 @@ const ITEMS = [
     url: "https://www.youtube.com/watch?v=MhQ9LJvto8w",
     description: "Using Google Sheets as a C2 channel — a living-off-the-land technique.",
     tags: ["cybersecurity", "living-off-the-land"],
-    date: "2024-07-12"
+    date: "2024-03-18"
   },
   {
     type: "youtube",
@@ -923,7 +923,7 @@ const ITEMS = [
     url: "https://www.youtube.com/watch?v=5wA0hUwEcZw",
     description: "CTF walkthrough recorded with a co-host.",
     tags: ["cybersecurity", "ctf"],
-    date: "2024-07-12"
+    date: "2023-09-10"
   },
   {
     type: "youtube",
@@ -931,7 +931,7 @@ const ITEMS = [
     url: "https://www.youtube.com/watch?v=jDD-fx88lRE",
     description: "Conference talk presenting at the AdelaideSEC 2023 SANS Dragos ICS CTF.",
     tags: ["cybersecurity", "ics", "ctf", "conference"],
-    date: "2024-07-12"
+    date: "2023-08-27"
   },
   {
     type: "youtube",
@@ -939,7 +939,7 @@ const ITEMS = [
     url: "https://www.youtube.com/watch?v=lVM60PVFjt8",
     description: "Breakdown of ransomware-as-a-service and the LockBit 3.0 builder.",
     tags: ["cybersecurity", "ransomware"],
-    date: "2024-07-12"
+    date: "2023-08-13"
   },
   {
     type: "youtube",
@@ -947,7 +947,7 @@ const ITEMS = [
     url: "https://www.youtube.com/watch?v=r0HiJsk0hK4",
     description: "Part 4: configuring a CloudFlare subdomain for a self-hosted CTFd instance.",
     tags: ["cybersecurity", "ctf", "cloud", "tutorial"],
-    date: "2024-07-12"
+    date: "2023-08-06"
   },
   {
     type: "youtube",
@@ -955,7 +955,7 @@ const ITEMS = [
     url: "https://www.youtube.com/watch?v=bAeDjM8PvrE",
     description: "Conference talk on tabletop exercises from BSides Brisbane 2023.",
     tags: ["cybersecurity", "conference", "incident-response"],
-    date: "2024-07-12"
+    date: "2023-07-23"
   },
   {
     type: "youtube",
@@ -1075,7 +1075,7 @@ const ITEMS = [
     url: "https://www.youtube.com/watch?v=YuZDCmAw8ls",
     description: "Guest chat with Chris on the Hardly Adequate podcast.",
     tags: ["hardly-adequate", "podcast", "guest-interview"],
-    date: "2025-07-12"
+    date: "2024-10-06"
   },
   {
     type: "podcast",
@@ -1083,7 +1083,7 @@ const ITEMS = [
     url: "https://www.youtube.com/watch?v=Aprv82MOzBI",
     description: "Guest chat with Julian on the Hardly Adequate podcast.",
     tags: ["hardly-adequate", "podcast", "guest-interview"],
-    date: "2025-07-12"
+    date: "2024-09-01"
   },
   {
     type: "podcast",
@@ -1091,7 +1091,7 @@ const ITEMS = [
     url: "https://www.youtube.com/watch?v=KSn1SvlWKLk",
     description: "Guest chat with Craig Morris on the Hardly Adequate podcast.",
     tags: ["hardly-adequate", "podcast", "guest-interview"],
-    date: "2025-07-12"
+    date: "2024-08-04"
   },
   {
     type: "podcast",
@@ -1099,7 +1099,7 @@ const ITEMS = [
     url: "https://www.youtube.com/watch?v=kqpK6TP1-0s",
     description: "Weekly update episode of the Hardly Adequate podcast.",
     tags: ["hardly-adequate", "podcast", "weekly-update"],
-    date: "2025-07-12"
+    date: "2024-07-22"
   },
   {
     type: "podcast",
@@ -1107,7 +1107,7 @@ const ITEMS = [
     url: "https://www.youtube.com/watch?v=ld4yuzIEHaw",
     description: "Weekly update episode of the Hardly Adequate podcast.",
     tags: ["hardly-adequate", "podcast", "weekly-update"],
-    date: "2025-07-12"
+    date: "2024-07-14"
   },
   {
     type: "podcast",
@@ -1115,7 +1115,7 @@ const ITEMS = [
     url: "https://www.youtube.com/watch?v=5hqCnyNsTls",
     description: "Weekly update episode of the Hardly Adequate podcast.",
     tags: ["hardly-adequate", "podcast", "weekly-update"],
-    date: "2024-07-12"
+    date: "2024-07-07"
   },
   {
     type: "podcast",
@@ -1123,7 +1123,7 @@ const ITEMS = [
     url: "https://www.youtube.com/watch?v=94YIs6av5o0",
     description: "Weekly update episode of the Hardly Adequate podcast.",
     tags: ["hardly-adequate", "podcast", "weekly-update"],
-    date: "2024-07-12"
+    date: "2024-07-01"
   },
   {
     type: "podcast",
@@ -1131,7 +1131,7 @@ const ITEMS = [
     url: "https://www.youtube.com/watch?v=a23O5_AR2so",
     description: "Guest chat with Tom Marsden on the Hardly Adequate podcast.",
     tags: ["hardly-adequate", "podcast", "guest-interview"],
-    date: "2024-07-12"
+    date: "2024-06-30"
   },
   {
     type: "podcast",
@@ -1139,7 +1139,7 @@ const ITEMS = [
     url: "https://www.youtube.com/watch?v=9ln0C4Mtu4w",
     description: "Weekly update episode of the Hardly Adequate podcast.",
     tags: ["hardly-adequate", "podcast", "weekly-update"],
-    date: "2024-07-12"
+    date: "2024-06-24"
   },
   {
     type: "podcast",
@@ -1147,7 +1147,7 @@ const ITEMS = [
     url: "https://www.youtube.com/watch?v=kf0dJBJe68w",
     description: "Guest chat catching up with Andrew Jaeger.",
     tags: ["hardly-adequate", "podcast", "guest-interview"],
-    date: "2024-07-12"
+    date: "2024-06-02"
   },
   {
     type: "podcast",
@@ -1155,7 +1155,7 @@ const ITEMS = [
     url: "https://www.youtube.com/watch?v=9Nw_3G6zcIA",
     description: "Guest chat with Bruce on the Hardly Adequate podcast.",
     tags: ["hardly-adequate", "podcast", "guest-interview"],
-    date: "2024-07-12"
+    date: "2024-04-29"
   },
   {
     type: "podcast",
@@ -1163,7 +1163,7 @@ const ITEMS = [
     url: "https://www.youtube.com/watch?v=d1UJpAbq7Dk",
     description: "Weekly update episode of the Hardly Adequate podcast.",
     tags: ["hardly-adequate", "podcast", "weekly-update"],
-    date: "2024-07-12"
+    date: "2024-04-29"
   },
   {
     type: "podcast",
@@ -1171,7 +1171,7 @@ const ITEMS = [
     url: "https://www.youtube.com/watch?v=VIqXgbh66ls",
     description: "Weekly update episode of the Hardly Adequate podcast.",
     tags: ["hardly-adequate", "podcast", "weekly-update"],
-    date: "2024-07-12"
+    date: "2024-04-22"
   },
   {
     type: "podcast",
@@ -1179,7 +1179,7 @@ const ITEMS = [
     url: "https://www.youtube.com/watch?v=_A3DNsHhMrs",
     description: "Weekly update episode of the Hardly Adequate podcast.",
     tags: ["hardly-adequate", "podcast", "weekly-update"],
-    date: "2024-07-12"
+    date: "2024-04-14"
   },
   {
     type: "podcast",
@@ -1187,7 +1187,7 @@ const ITEMS = [
     url: "https://www.youtube.com/watch?v=7BYGV6ODQbM",
     description: "Weekly update episode of the Hardly Adequate podcast.",
     tags: ["hardly-adequate", "podcast", "weekly-update"],
-    date: "2024-07-12"
+    date: "2024-04-07"
   },
   {
     type: "podcast",
@@ -1195,7 +1195,7 @@ const ITEMS = [
     url: "https://www.youtube.com/watch?v=dVDKwDA-bqQ",
     description: "Guest chat with Jacob Latonis about the 100 Days of Yara project.",
     tags: ["hardly-adequate", "podcast", "guest-interview"],
-    date: "2024-07-12"
+    date: "2024-04-02"
   },
   {
     type: "podcast",
@@ -1203,7 +1203,7 @@ const ITEMS = [
     url: "https://www.youtube.com/watch?v=ml_ICMJxVw4",
     description: "Weekly update episode of the Hardly Adequate podcast.",
     tags: ["hardly-adequate", "podcast", "weekly-update"],
-    date: "2024-07-12"
+    date: "2024-03-24"
   },
   {
     type: "podcast",
@@ -1211,7 +1211,7 @@ const ITEMS = [
     url: "https://www.youtube.com/watch?v=Rf5rvqYApXQ",
     description: "Weekly update episode of the Hardly Adequate podcast.",
     tags: ["hardly-adequate", "podcast", "weekly-update"],
-    date: "2024-07-12"
+    date: "2024-03-18"
   },
   {
     type: "podcast",
@@ -1219,7 +1219,7 @@ const ITEMS = [
     url: "https://www.youtube.com/watch?v=JIvfuoMAa-U",
     description: "Weekly update episode of the Hardly Adequate podcast.",
     tags: ["hardly-adequate", "podcast", "weekly-update"],
-    date: "2024-07-12"
+    date: "2024-03-10"
   },
   {
     type: "podcast",
@@ -1227,7 +1227,7 @@ const ITEMS = [
     url: "https://www.youtube.com/watch?v=73fdVoFQDkw",
     description: "Weekly update episode of the Hardly Adequate podcast.",
     tags: ["hardly-adequate", "podcast", "weekly-update"],
-    date: "2024-07-12"
+    date: "2024-03-03"
   },
   {
     type: "podcast",
@@ -1235,7 +1235,7 @@ const ITEMS = [
     url: "https://www.youtube.com/watch?v=NIeSWTjAUrI",
     description: "Weekly update episode of the Hardly Adequate podcast.",
     tags: ["hardly-adequate", "podcast", "weekly-update"],
-    date: "2024-07-12"
+    date: "2024-02-26"
   },
   {
     type: "podcast",
@@ -1243,7 +1243,7 @@ const ITEMS = [
     url: "https://www.youtube.com/watch?v=0QswtgRcmUk",
     description: "Weekly update episode of the Hardly Adequate podcast.",
     tags: ["hardly-adequate", "podcast", "weekly-update"],
-    date: "2024-07-12"
+    date: "2024-02-18"
   },
   {
     type: "podcast",
@@ -1251,7 +1251,7 @@ const ITEMS = [
     url: "https://www.youtube.com/watch?v=IYRCKOXUOTc",
     description: "Weekly update episode of the Hardly Adequate podcast.",
     tags: ["hardly-adequate", "podcast", "weekly-update"],
-    date: "2024-07-12"
+    date: "2024-02-12"
   },
   {
     type: "podcast",
@@ -1259,7 +1259,7 @@ const ITEMS = [
     url: "https://www.youtube.com/watch?v=xKR5cRIDll0",
     description: "Weekly update episode of the Hardly Adequate podcast.",
     tags: ["hardly-adequate", "podcast", "weekly-update"],
-    date: "2024-07-12"
+    date: "2024-02-05"
   },
   {
     type: "podcast",
@@ -1267,7 +1267,7 @@ const ITEMS = [
     url: "https://www.youtube.com/watch?v=5KMS0XTFX9U",
     description: "Weekly update episode of the Hardly Adequate podcast.",
     tags: ["hardly-adequate", "podcast", "weekly-update"],
-    date: "2024-07-12"
+    date: "2024-01-29"
   },
   {
     type: "youtube",
