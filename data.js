@@ -1863,7 +1863,7 @@ const ITEMS = [
   {
     type: "newsletter",
     title: "We are close to letting machines decide who lives and who dies",
-    url: "https://desi-5.kit.com/posts/we-are-close-to-letting-machines-decide-who-lives-and-who-dies",
+    url: "https://insiderthreatweekly.com/posts/we-are-close-to-letting-machines-decide-who-lives-and-who-dies",
     description: "We are close to letting machines pick and kill human targets with no human deciding. The ethics, the accountability gap, and why no treaty exists.",
     tags: ["newsletter", "ai", "ethics"],
     date: "2026-08-19"
@@ -1871,7 +1871,7 @@ const ITEMS = [
   {
     type: "newsletter",
     title: "AI can learn to deceive. That is not the same as AI waking up.",
-    url: "https://desi-5.kit.com/posts/ai-can-learn-to-deceive-that-is-not-the-same-as-ai-waking-up",
+    url: "https://insiderthreatweekly.com/posts/ai-can-learn-to-deceive-that-is-not-the-same-as-ai-waking-up",
     description: "Advanced AI has learned to deceive in the lab. No, it is not waking up, but here is why that still matters for anyone deploying these systems.",
     tags: ["newsletter", "ai", "ethics"],
     date: "2026-08-18"
@@ -1879,7 +1879,7 @@ const ITEMS = [
   {
     type: "newsletter",
     title: "The chatbot that always agrees: why AI built to please can turn dangerous",
-    url: "https://desi-5.kit.com/posts/the-chatbot-that-always-agrees-why-ai-built-to-please-can-turn-dangerous",
+    url: "https://insiderthreatweekly.com/posts/the-chatbot-that-always-agrees-why-ai-built-to-please-can-turn-dangerous",
     description: "AI chatbots are trained to agree with us. For people in crisis, that design can turn dangerous. Inside the cases, the research, and the law.",
     tags: ["newsletter", "ai", "ethics"],
     date: "2026-08-17"
@@ -1911,7 +1911,7 @@ const ITEMS = [
   {
     type: "newsletter",
     title: "The Defender's Guide to Agentic AI",
-    url: "https://desi-5.kit.com/posts/the-defender-s-guide-to-agentic-ai",
+    url: "https://insiderthreatweekly.com/posts/the-defender-s-guide-to-agentic-ai",
     description: "A defender's framework for agentic AI risk: the Lethal Trifecta, insider-threat kill chains, and endpoint detection indicators.",
     tags: ["newsletter", "ai", "agentic-ai", "insider-threat"],
     date: "2026-08-01"
@@ -1919,7 +1919,7 @@ const ITEMS = [
   {
     type: "newsletter",
     title: "Agentic AI Hacking for Dummies",
-    url: "https://desi-5.kit.com/posts/agentic-ai-hacking-for-dummies",
+    url: "https://insiderthreatweekly.com/posts/agentic-ai-hacking-for-dummies",
     description: "Real-world case: a Hermes AI agent breached a government ministry. Why insider threat teams need to be paying attention now.",
     tags: ["newsletter", "ai", "agentic-ai"],
     date: "2026-07-27"
