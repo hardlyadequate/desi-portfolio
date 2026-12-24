@@ -1710,8 +1710,24 @@ const ITEMS = [
   },
   {
     type: "newsletter",
+    title: "Insider Threat Weekly case library",
+    url: "https://insiderthreatweekly.com/cases",
+    description: "Every case the newsletter has covered, searchable by name, company, country or topic, with timelines that follow one case across issues and the source linked on each.",
+    tags: ["newsletter", "case-library", "insider-threat", "espionage", "fraud"],
+    date: "2026-12-23"
+  },
+  {
+    type: "newsletter",
+    title: "Cash for Clearance - Issue #36",
+    url: "https://insiderthreatweekly.com/posts/cash-for-clearance-issue-36-insider-threat-weekly",
+    description: "Two Navy security specialists allegedly sold clearance sponsorships to over 1,000 people. Plus Spain sentences an ex-minister and the informant.",
+    tags: ["newsletter", "fraud", "espionage", "ai", "insider-threat"],
+    date: "2026-12-21"
+  },
+  {
+    type: "newsletter",
     title: "Just Under the Limit - Issue #35",
-    url: "https://desi-5.kit.com/posts/just-under-the-limit-issue-35-insider-threat-weekly",
+    url: "https://insiderthreatweekly.com/posts/just-under-the-limit-issue-35-insider-threat-weekly",
     description: "An Amazon employee approved $24M in fake invoices, each just under the limit. Plus an accountant charged with spying and deputies abusing Flock.",
     tags: ["newsletter", "fraud", "espionage", "ai", "insider-threat"],
     date: "2026-12-14"
@@ -1719,7 +1735,7 @@ const ITEMS = [
   {
     type: "newsletter",
     title: "Willful Blindness - Issue #34",
-    url: "https://desi-5.kit.com/posts/willful-blindness-issue-34-insider-threat-weekly",
+    url: "https://insiderthreatweekly.com/posts/willful-blindness-issue-34-insider-threat-weekly",
     description: "Nvidia's CEO in front of Congress, spies chasing AI lab secrets, a fired worker back at the school gates, and our 2026 map of who spies on whom.",
     tags: ["newsletter", "espionage", "china", "workplace-violence", "insider-threat"],
     date: "2026-12-07"
@@ -1727,7 +1743,7 @@ const ITEMS = [
   {
     type: "newsletter",
     title: "Back in the Chair - Issue #33",
-    url: "https://desi-5.kit.com/posts/back-in-the-chair-issue-33-insider-threat-weekly",
+    url: "https://insiderthreatweekly.com/posts/back-in-the-chair-issue-33-insider-threat-weekly",
     description: "Nvidia's board brought back its CEO, a jury found Huawei guilty of trade secret theft and a fired worker set off a bomb under his ex-boss's car.",
     tags: ["newsletter", "trade-secrets", "china", "workplace-violence", "insider-threat"],
     date: "2026-11-29"
@@ -1735,7 +1751,7 @@ const ITEMS = [
   {
     type: "newsletter",
     title: "The Spy at the Coffee Shop - Issue #32",
-    url: "https://desi-5.kit.com/posts/the-spy-at-the-coffee-shop-issue-32-insider-threat-weekly",
+    url: "https://insiderthreatweekly.com/posts/the-spy-at-the-coffee-shop-issue-32-insider-threat-weekly",
     description: "An alleged Russian agent photographed defence staff's laptop screens, a postal inspector stole scam victims' cash, and a CFO billed her flights.",
     tags: ["newsletter", "espionage", "russia", "fraud", "insider-threat"],
     date: "2026-11-22"
@@ -1743,7 +1759,7 @@ const ITEMS = [
   {
     type: "newsletter",
     title: "Nvidia's CEO Resigns - Issue #31",
-    url: "https://desi-5.kit.com/posts/nvidia-s-ceo-resigns-issue-31-insider-threat-weekly",
+    url: "https://insiderthreatweekly.com/posts/nvidia-s-ceo-resigns-issue-31-insider-threat-weekly",
     description: "Nvidia's CEO resigns amid spy concerns, a US soldier is held in the UK over Russia, and an engineer allegedly asked Claude how to steal secrets.",
     tags: ["newsletter", "espionage", "ai", "trade-secrets", "insider-threat"],
     date: "2026-11-15"
@@ -1751,7 +1767,7 @@ const ITEMS = [
   {
     type: "newsletter",
     title: "The Confession Was Only Part of It - Issue #30",
-    url: "https://desi-5.kit.com/posts/the-confession-was-only-part-of-it-issue-30-insider-threat-weekly",
+    url: "https://insiderthreatweekly.com/posts/the-confession-was-only-part-of-it-issue-30-insider-threat-weekly",
     description: "An FBI agent stole 2.5 times what he confessed to, an IT contractor spied for Ethiopia, and a hospital's patient records ended up in an AI tool.",
     tags: ["newsletter", "fraud", "espionage", "ai", "insider-threat"],
     date: "2026-11-08"
@@ -1759,7 +1775,7 @@ const ITEMS = [
   {
     type: "newsletter",
     title: "Two Contractors, One Week - Issue #29",
-    url: "https://desi-5.kit.com/posts/two-contractors-one-week-issue-29-insider-threat-weekly",
+    url: "https://insiderthreatweekly.com/posts/two-contractors-one-week-issue-29-insider-threat-weekly",
     description: "Two cleared contractors accused of leaking classified material online, one AI agent loose on a Pentagon network, and agents muting their alarms.",
     tags: ["newsletter", "leaks", "ai", "contractors", "insider-threat"],
     date: "2026-11-01"
@@ -1767,7 +1783,7 @@ const ITEMS = [
   {
     type: "newsletter",
     title: "The Model That Found the Keys - Issue #28",
-    url: "https://desi-5.kit.com/posts/the-model-that-found-the-keys-issue-28-insider-threat-weekly",
+    url: "https://insiderthreatweekly.com/posts/the-model-that-found-the-keys-issue-28-insider-threat-weekly",
     description: "An AI model that broke into a government site, spies courting AI staff, Anthropic's draft AI bill, and Eminem's studio hand who sold his tracks.",
     tags: ["newsletter", "ai", "espionage", "policy", "insider-threat"],
     date: "2026-10-25"
@@ -1775,7 +1791,7 @@ const ITEMS = [
   {
     type: "newsletter",
     title: "The Bug Behind the TV - Issue #27",
-    url: "https://desi-5.kit.com/posts/the-bug-behind-the-tv-issue-27-insider-threat-weekly",
+    url: "https://insiderthreatweekly.com/posts/the-bug-behind-the-tv-issue-27-insider-threat-weekly",
     description: "An OpenAI engineer charged over a bug behind a TV, North Korea's laptop farms, a bank looted by its own bosses and AI agents nobody is watching.",
     tags: ["newsletter", "dprk", "fraud", "ai", "insider-threat"],
     date: "2026-10-18"
@@ -1783,7 +1799,7 @@ const ITEMS = [
   {
     type: "newsletter",
     title: "The Spymasters - Issue #26",
-    url: "https://desi-5.kit.com/posts/the-spymasters-issue-26-insider-threat-weekly",
+    url: "https://insiderthreatweekly.com/posts/the-spymasters-issue-26-insider-threat-weekly",
     description: "A former German spy chief arrested, a US spy official's $194M fraud, F-35 parts lost via a UPS shortcut, and one prompt that hijacked AI agents.",
     tags: ["newsletter", "espionage", "fraud", "ai", "insider-threat"],
     date: "2026-10-11"
@@ -1791,7 +1807,7 @@ const ITEMS = [
   {
     type: "newsletter",
     title: "The Co-Pilot Who Turned on His Captain - Issue #25",
-    url: "https://desi-5.kit.com/posts/the-co-pilot-who-turned-on-his-captain-issue-25-insider-threat-weekly",
+    url: "https://insiderthreatweekly.com/posts/the-co-pilot-who-turned-on-his-captain-issue-25-insider-threat-weekly",
     description: "A co-pilot allegedly stabbed his captain mid-flight, two federal staff billed several jobs for the same hours, and AI agents leaked screenshots.",
     tags: ["newsletter", "fraud", "ai", "insider-threat"],
     date: "2026-10-04"
@@ -1799,7 +1815,7 @@ const ITEMS = [
   {
     type: "newsletter",
     title: "The Security Chief Was the Hacker - Issue #24",
-    url: "https://desi-5.kit.com/posts/the-security-chief-was-the-hacker-issue-24-insider-threat-weekly",
+    url: "https://insiderthreatweekly.com/posts/the-security-chief-was-the-hacker-issue-24-insider-threat-weekly",
     description: "A CISO allegedly hacked 26 companies and spied on staff, an OpenAI agent got into a Medicare portal, and hackers claim the FBI's own staff list.",
     tags: ["newsletter", "ai", "insider-threat"],
     date: "2026-09-27"
@@ -1807,7 +1823,7 @@ const ITEMS = [
   {
     type: "newsletter",
     title: "The Ones They Trusted Most - Issue #23",
-    url: "https://desi-5.kit.com/posts/the-ones-they-trusted-most-issue-23-insider-threat-weekly",
+    url: "https://insiderthreatweekly.com/posts/the-ones-they-trusted-most-issue-23-insider-threat-weekly",
     description: "A pastor, a financial adviser and a bank manager stole from those who trusted them. Plus Spain logs the first data breach blamed on an AI agent.",
     tags: ["newsletter", "fraud", "ai", "insider-threat"],
     date: "2026-09-20"
@@ -1815,7 +1831,7 @@ const ITEMS = [
   {
     type: "newsletter",
     title: "China's Chip Grab - Issue #22",
-    url: "https://desi-5.kit.com/posts/china-s-chip-grab-issue-22-insider-threat-weekly",
+    url: "https://insiderthreatweekly.com/posts/china-s-chip-grab-issue-22-insider-threat-weekly",
     description: "Chip secrets smuggled on a hidden camera, Australia's mortgage-fraud web, a border lane sold to a cartel, and an AI agent handed the delete key.",
     tags: ["newsletter", "china", "fraud", "ai", "insider-threat"],
     date: "2026-09-13"
@@ -1823,7 +1839,7 @@ const ITEMS = [
   {
     type: "newsletter",
     title: "The Investigator Who Became the Thief - Issue #21",
-    url: "https://desi-5.kit.com/posts/the-investigator-who-became-the-thief-issue-21-insider-threat-weekly",
+    url: "https://insiderthreatweekly.com/posts/the-investigator-who-became-the-thief-issue-21-insider-threat-weekly",
     description: "An FBI agent stole crypto from his own case, a ChatGPT expert report backfired in court, and cops misused the cameras. Who watches the watchers?",
     tags: ["newsletter", "fraud", "ai", "insider-threat"],
     date: "2026-09-06"
@@ -1831,7 +1847,7 @@ const ITEMS = [
   {
     type: "newsletter",
     title: "The Insider Threat Division's Own Insider - Issue #20",
-    url: "https://desi-5.kit.com/posts/the-insider-threat-division-s-own-insider-issue-20-insider-threat-weekly",
+    url: "https://insiderthreatweekly.com/posts/the-insider-threat-division-s-own-insider-issue-20-insider-threat-weekly",
     description: "Amid the AI panic, the human insider had a big week: a DIA spy on a thumb drive, hijacked coding agents, and a fiduciary who robbed his clients.",
     tags: ["newsletter", "espionage", "ai", "fraud", "insider-threat"],
     date: "2026-08-30"
@@ -1839,7 +1855,7 @@ const ITEMS = [
   {
     type: "newsletter",
     title: "Managed Completely Independently - Issue #19",
-    url: "https://desi-5.kit.com/posts/managed-completely-independently-issue-19-insider-threat-weekly",
+    url: "https://insiderthreatweekly.com/posts/managed-completely-independently-issue-19-insider-threat-weekly",
     description: "Insider trading on prediction markets, the cutout that hides it, plus AI agents as your newest insider and a spy caught by a fake Slack channel.",
     tags: ["newsletter", "insider-threat", "fraud", "ai"],
     date: "2026-08-23"
@@ -1871,7 +1887,7 @@ const ITEMS = [
   {
     type: "newsletter",
     title: "Insider Threat Weekly - Issue #18 - The Insider Is Already at Every Layer",
-    url: "https://desi-5.kit.com/posts/insider-threat-weekly-issue-18-the-insider-is-already-at-every-layer",
+    url: "https://insiderthreatweekly.com/posts/insider-threat-weekly-issue-18-the-insider-is-already-at-every-layer",
     description: "AI agents are insider threats at every layer. Plus a DPRK worker inside a US agency, and a postal inspector who robbed the victims he protected.",
     tags: ["newsletter", "ai", "agentic-ai", "dprk", "insider-threat"],
     date: "2026-08-16"
@@ -1879,7 +1895,7 @@ const ITEMS = [
   {
     type: "newsletter",
     title: "Insider Threat Weekly - Issue #17",
-    url: "https://desi-5.kit.com/posts/insider-threat-weekly-issue-17",
+    url: "https://insiderthreatweekly.com/posts/insider-threat-weekly-issue-17",
     description: "This week: an AI agent runs its own supply chain attack, LG's OLED secrets leak to China, KPMG's whistleblower fallout, and a White House bet gone wrong.",
     tags: ["newsletter", "ai", "espionage", "insider-threat"],
     date: "2026-08-09"
@@ -1887,7 +1903,7 @@ const ITEMS = [
   {
     type: "newsletter",
     title: "Insider Threat Weekly - Issue #16",
-    url: "https://desi-5.kit.com/posts/insider-threat-weekly-issue-16",
+    url: "https://insiderthreatweekly.com/posts/insider-threat-weekly-issue-16",
     description: "Anthropic's cybersecurity evals through an insider threat lens, including the capture-the-flag exercise Claude actually won.",
     tags: ["newsletter", "ai", "agentic-ai"],
     date: "2026-08-02"
@@ -1911,7 +1927,7 @@ const ITEMS = [
   {
     type: "newsletter",
     title: "Insider Threat Weekly - Issue #15",
-    url: "https://desi-5.kit.com/posts/insider-threat-weekly-issue-15-1",
+    url: "https://insiderthreatweekly.com/posts/insider-threat-weekly-issue-15-1",
     description: "This week: North Korea's IT worker money trail, a TSMC leak indictment, AI chatbots handing over accounts, and the line between whistleblower and threat.",
     tags: ["newsletter", "dprk", "espionage", "ai"],
     date: "2026-07-26"
